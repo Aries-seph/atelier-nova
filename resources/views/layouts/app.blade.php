@@ -8,7 +8,7 @@
 
     <meta name="description" content="Atelier Nova, studio de création digitale et de communication.">
 
-    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
+    <link rel="stylesheet" href="{{ asset('/css/style.css') }}">
 </head>
 <body>
 
