@@ -25,3 +25,11 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+.git
+.github
+.env
+.env.*
+!.env.example
+/vendor
+/node_modules
